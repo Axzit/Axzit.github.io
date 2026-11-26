@@ -541,7 +541,7 @@ export default function SandSim({ gridState } = {}) {
       'div',
       { className: 'sandsim-header' },
       React.createElement('h2', { className: 'sandsim-title' }, 'SandSim'),
-      React.createElement('button', { className: 'btn btn-secondary', onClick: () => (window.location.hash = '#') }, 'Back')
+      React.createElement('a', { className: 'btn btn-secondary', href: '../#projects' }, 'Back')
     ),
     React.createElement(
       'div',
@@ -610,7 +610,7 @@ export default function SandSim({ gridState } = {}) {
       onClear: handleClear,
       onToggleErase: toggleErase,
       onRandomize: handleRandomize,
-      onBack: () => (window.location.hash = '#')
+      onBack: () => window.location.assign('../#projects')
     })
   );
 }

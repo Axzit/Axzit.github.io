@@ -1,17 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#050816" />
-    <meta name="description" content="Axzit" />
-    <title>Axzit</title>
-    <link rel="stylesheet" href="/src/index.css" />
-    <link rel="stylesheet" href="/src/App.css" />
-    <link rel="stylesheet" href="/src/SandSim.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090909">
+    <meta name="description" content="Axzit is Sharad’s personal site for code, simulations, and small experiments.">
+    <title>Axzit — Code &amp; Experiments</title>
+    <link rel="stylesheet" href="./site.css">
+    <script type="module" src="./home.js"></script>
   </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.js"></script>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="./" aria-label="Axzit home">
+          <span class="prompt-mark" aria-hidden="true">&gt;_</span>
+          <span>Axzit</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a class="nav-external" href="https://github.com/Axzit">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap">
+      <section class="hero" aria-labelledby="site-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">~/</span> Personal dev space</p>
+          <h1 id="site-title" class="wordmark">
+            <span class="wordmark-text">Axzit</span>
+            <span class="wordmark-art" aria-hidden="true">
+              <span class="letter-a"></span>
+              <span class="letter-x"></span>
+              <span class="letter-z"></span>
+              <span class="letter-i"></span>
+              <span class="letter-t"></span>
+            </span>
+          </h1>
+          <p class="hero-tagline">Code, experiments, and ideas.</p>
+          <p class="hero-description">A place for the things I build while exploring how things work.</p>
+          <a class="button" href="#projects"><span aria-hidden="true">[ ]</span> Explore projects</a>
+        </div>
+
+        <figure class="terrain">
+          <div class="terrain-header" aria-hidden="true">
+            <span class="terrain-file"><span class="file-icon"></span> terrain.js</span>
+            <span>Canvas / 2D</span>
+          </div>
+          <div class="terrain-view">
+            <canvas id="terrain-canvas" aria-hidden="true"></canvas>
+            <span class="view-corner corner-tl" aria-hidden="true"></span>
+            <span class="view-corner corner-tr" aria-hidden="true"></span>
+            <span class="view-corner corner-bl" aria-hidden="true"></span>
+            <span class="view-corner corner-br" aria-hidden="true"></span>
+          </div>
+          <figcaption class="terrain-caption">
+            <span>Procedural terrain</span>
+            <button class="terrain-toggle" type="button" hidden>Pause</button>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="section-title">
+          <span class="section-mark" aria-hidden="true">//</span>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+        <a class="project" href="./sandsim/">
+          <span class="project-icon" aria-hidden="true"></span>
+          <div class="project-info">
+            <h3>SandSim</h3>
+            <p>A browser-based falling sand playground.</p>
+          </div>
+          <span class="project-action">Run demo</span>
+        </a>
+      </section>
+
+      <section id="about" class="section about" aria-labelledby="about-title">
+        <div class="section-title">
+          <span class="section-mark" aria-hidden="true">//</span>
+          <h2 id="about-title">About</h2>
+        </div>
+        <div class="about-copy">
+          <p>I’m Sharad. I’ve been coding for fun since 2017. Axzit is where I share side projects, from browser simulations to experiments inspired by physics and maths.</p>
+          <a id="contact" href="https://www.instagram.com/sharad.jpeg">Get in touch on Instagram</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap site-footer">
+      <span>Axzit / Sharad</span>
+      <a href="#top">Back to top</a>
+    </footer>
   </body>
 </html>

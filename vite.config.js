@@ -1,6 +1,14 @@
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vite';
-import react from '@vitejs/plugin-react';
+
+const page = (path) => fileURLToPath(new URL(path, import.meta.url));
 
 export default defineConfig({
-  plugins: [react()],
+  base: './',
+  appType: 'mpa',
+  build: {
+    rollupOptions: {
+      input: [page('./index.html'), page('./sandsim/index.html')],
+    },
+  },
 });
